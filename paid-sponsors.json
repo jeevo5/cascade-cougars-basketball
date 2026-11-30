@@ -1,6 +1,26 @@
 {
   "season": "2026–27",
-  "publicationRule": "Include a sponsor only after payment is confirmed, and list it at the level paid.",
-  "programPartners": [],
-  "readerBoardSponsors": []
+  "publicationRule": "Display program sponsors after confirmation by the head coach. Payment receipt and deposit reconciliation are tracked separately.",
+  "programPartners": [
+    {
+      "name": "Physicality Physical Therapy"
+    },
+    {
+      "name": "Synergy One Lending"
+    }
+  ],
+  "readerBoardSponsors": [
+    {
+      "name": "Capital Rental"
+    },
+    {
+      "name": "Lotus Divorce & Family Mediation"
+    }
+  ],
+  "awardsSponsors": [
+    {
+      "name": "Ted Ferry — State Farm",
+      "role": "Player Recognition Sponsor"
+    }
+  ]
 }
