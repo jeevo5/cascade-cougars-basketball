@@ -385,17 +385,22 @@
 <div class="support-card sponsor-card">
 <small>2026–27 SPONSORS</small>
 <strong>COMMUNITY PARTNERS</strong>
-<p class="sponsor-intro">Paid sponsors are recognized at the level their contribution supports. Names and logos appear after payment is confirmed.</p>
+<p class="sponsor-intro">Confirmed sponsors are recognized for their support of Cascade Boys Basketball. We appreciate their investment in our student-athletes.</p>
 <div class="sponsor-tiers">
 <section class="sponsor-tier" aria-labelledby="program-partner-title">
 <h3 id="program-partner-title">Program Partners <span>$1,000</span></h3>
 <p class="sponsor-tier-copy">Limited logo placement on program warmups and T-shirts, plus reader-board, PA and social media recognition.</p>
-<ul class="sponsor-list" id="programPartnerSponsors" aria-live="polite"><li class="sponsor-empty">Sponsor names and logos will appear here after payment is confirmed.</li></ul>
+<ul class="sponsor-list" id="programPartnerSponsors" aria-live="polite"><li class="sponsor-empty">Sponsor names and logos will appear here after sponsorship is confirmed.</li></ul>
 </section>
 <section class="sponsor-tier" aria-labelledby="reader-board-title">
 <h3 id="reader-board-title">Reader Board Sponsors <span>$450</span></h3>
 <p class="sponsor-tier-copy">Season-long reader-board advertising.</p>
-<ul class="sponsor-list" id="readerBoardSponsors" aria-live="polite"><li class="sponsor-empty">Sponsor names and logos will appear here after payment is confirmed.</li></ul>
+<ul class="sponsor-list" id="readerBoardSponsors" aria-live="polite"><li class="sponsor-empty">Sponsor names and logos will appear here after sponsorship is confirmed.</li></ul>
+</section>
+<section class="sponsor-tier" aria-labelledby="award-sponsors-title">
+<h3 id="award-sponsors-title">Player Recognition Sponsors</h3>
+<p class="sponsor-tier-copy">Supporting our Hard Hat and player-recognition awards.</p>
+<ul class="sponsor-list" id="awardsSponsors" aria-live="polite"><li class="sponsor-empty">Recognition partners will appear here once confirmed.</li></ul>
 </section>
 </div>
 <a class="sponsor-cta" href="mailto:cascadehoop1@gmail.com?subject=Cascade%20Basketball%20Sponsorship">Ask about supporting the Cougs</a>
@@ -552,18 +557,20 @@ menu.addEventListener('click',()=>{const o=nav.classList.toggle('open');menu.set
 
 <script>
 (async function(){
-  const groups={programPartners:[],readerBoardSponsors:[]};
+  const groups={programPartners:[],readerBoardSponsors:[],awardsSponsors:[]};
   try{
     const response=await fetch('/paid-sponsors.json',{cache:'no-store'});
     if(response.ok){
       const data=await response.json();
       if(Array.isArray(data.programPartners))groups.programPartners=data.programPartners;
       if(Array.isArray(data.readerBoardSponsors))groups.readerBoardSponsors=data.readerBoardSponsors;
+      if(Array.isArray(data.awardsSponsors))groups.awardsSponsors=data.awardsSponsors;
     }
   }catch(error){}
   const targets=[
     ['programPartners','programPartnerSponsors'],
-    ['readerBoardSponsors','readerBoardSponsors']
+    ['readerBoardSponsors','readerBoardSponsors'],
+    ['awardsSponsors','awardsSponsors']
   ];
   for(const [key,id] of targets){
     const list=document.getElementById(id);
@@ -573,7 +580,7 @@ menu.addEventListener('click',()=>{const o=nav.classList.toggle('open');menu.set
     if(!entries.length){
       const empty=document.createElement('li');
       empty.className='sponsor-empty';
-      empty.textContent='Sponsor names and logos will appear here after payment is confirmed.';
+      empty.textContent='Sponsor names and logos will appear here after sponsorship is confirmed.';
       list.append(empty);
       continue;
     }
@@ -609,7 +616,8 @@ menu.addEventListener('click',()=>{const o=nav.classList.toggle('open');menu.set
   if(footer&&footerGrid){
     const approved=[
       ...groups.programPartners.map(sponsor=>({sponsor,tier:'Program Partner'})),
-      ...groups.readerBoardSponsors.map(sponsor=>({sponsor,tier:'Reader Board Sponsor'}))
+      ...groups.readerBoardSponsors.map(sponsor=>({sponsor,tier:'Reader Board Sponsor'})),
+      ...groups.awardsSponsors.map(sponsor=>({sponsor,tier:sponsor.role||'Player Recognition Sponsor'}))
     ].filter(entry=>entry.sponsor&&typeof entry.sponsor.name==='string'&&entry.sponsor.name.trim());
     for(const {sponsor,tier} of approved){
       const website=typeof sponsor.website==='string'?sponsor.website.trim():'';
