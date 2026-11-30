@@ -3,24 +3,29 @@
   "publicationRule": "Display program sponsors after confirmation by the head coach. Payment receipt and deposit reconciliation are tracked separately.",
   "programPartners": [
     {
-      "name": "Physicality Physical Therapy"
+      "name": "Physicality Physical Therapy",
+      "logo": "assets/sponsors/physicality.webp"
     },
     {
-      "name": "Synergy One Lending"
+      "name": "Synergy One Lending",
+      "logo": "assets/sponsors/synergy-one-lending.webp"
     }
   ],
   "readerBoardSponsors": [
     {
-      "name": "Capital Rental"
+      "name": "Capital Rental",
+      "logo": "assets/sponsors/capital-rental.webp"
     },
     {
-      "name": "Lotus Divorce & Family Mediation"
+      "name": "Lotus Divorce & Family Mediation",
+      "logo": "assets/sponsors/lotus-mediation.webp"
     }
   ],
   "awardsSponsors": [
     {
       "name": "Ted Ferry — State Farm",
-      "role": "Player Recognition Sponsor"
+      "role": "Player Recognition Sponsor",
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/9/9a/State_Farm_logo.svg"
     }
   ]
 }
