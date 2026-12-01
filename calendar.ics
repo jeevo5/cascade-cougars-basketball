@@ -435,21 +435,10 @@ STATUS:CONFIRMED
 SEQUENCE:0
 END:VEVENT
 BEGIN:VEVENT
-UID:2e4fcca103b8456494e1@cascadecougarsbasketball.com
+UID:744717348ddd4846e948@cascadecougarsbasketball.com
 DTSTAMP:20261005T000000Z
-DTSTART:20261204T015000Z
-DTEND:20261204T022000Z
-SUMMARY:TENTATIVE — Cascade Boys Basketball Program Dinner #1 (BBQ)
-LOCATION:Cascade High School
-DESCRIPTION:Tentative gym-sharing slot. Check cascadecougarsbasketball.com for current details and updates.
-STATUS:TENTATIVE
-SEQUENCE:0
-END:VEVENT
-BEGIN:VEVENT
-UID:c1e9ae5f19b977e1267c@cascadecougarsbasketball.com
-DTSTAMP:20261005T000000Z
-DTSTART:20261204T023000Z
-DTEND:20261204T043000Z
+DTSTART:20261204T020000Z
+DTEND:20261204T040000Z
 SUMMARY:JV2 Practice — Aux Gym
 LOCATION:Cascade High School — Aux Gym
 DESCRIPTION:Cascade Boys Basketball. Check cascadecougarsbasketball.com for current details and updates.
@@ -565,22 +554,33 @@ STATUS:CONFIRMED
 SEQUENCE:0
 END:VEVENT
 BEGIN:VEVENT
-UID:0527e88b66667f8d16e7@cascadecougarsbasketball.com
+UID:25cf5c4b5559aacaa98e@cascadecougarsbasketball.com
 DTSTAMP:20261005T000000Z
 DTSTART:20261210T233000Z
 DTEND:20261211T013000Z
-SUMMARY:JV2 Practice — Aux Gym
+SUMMARY:JV/Varsity Practice — Aux Gym
 LOCATION:Cascade High School — Aux Gym
 DESCRIPTION:Cascade Boys Basketball. Check cascadecougarsbasketball.com for current details and updates.
 STATUS:CONFIRMED
 SEQUENCE:0
 END:VEVENT
 BEGIN:VEVENT
-UID:4595c2bb134f39b712d3@cascadecougarsbasketball.com
+UID:389a4017b24823a72fc6@cascadecougarsbasketball.com
 DTSTAMP:20261005T000000Z
-DTSTART:20261211T020000Z
+DTSTART:20261211T013000Z
+DTEND:20261211T020000Z
+SUMMARY:Cascade Boys Basketball Program Dinner #1
+LOCATION:Cascade High School — dinner location TBD
+DESCRIPTION:Cascade Boys Basketball. Check cascadecougarsbasketball.com for current details and updates.
+STATUS:CONFIRMED
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:89cb20b0a337bbcc9eda@cascadecougarsbasketball.com
+DTSTAMP:20261005T000000Z
+DTSTART:20261211T023000Z
 DTEND:20261211T040000Z
-SUMMARY:JV/Varsity Practice — Main Gym
+SUMMARY:JV2 Practice — Main Gym
 LOCATION:Cascade High School — Main Gym
 DESCRIPTION:Cascade Boys Basketball. Check cascadecougarsbasketball.com for current details and updates.
 STATUS:CONFIRMED
@@ -1199,20 +1199,20 @@ STATUS:CONFIRMED
 SEQUENCE:0
 END:VEVENT
 BEGIN:VEVENT
-UID:e43b46eeed9f9bf1c434@cascadecougarsbasketball.com
+UID:ab98d4c62d29de196004@cascadecougarsbasketball.com
 DTSTAMP:20261005T000000Z
-DTSTART:20270114T014500Z
-DTEND:20270114T022000Z
-SUMMARY:TENTATIVE — Cascade Boys Basketball Program Dinner #2
+DTSTART:20270114T013000Z
+DTEND:20270114T020000Z
+SUMMARY:Cascade Boys Basketball Program Dinner #2
 LOCATION:Cascade High School — dinner location TBD
-DESCRIPTION:Tentative gym-sharing slot. Check cascadecougarsbasketball.com for current details and updates.
-STATUS:TENTATIVE
+DESCRIPTION:Cascade Boys Basketball. Check cascadecougarsbasketball.com for current details and updates.
+STATUS:CONFIRMED
 SEQUENCE:0
 END:VEVENT
 BEGIN:VEVENT
-UID:bc4bbe05914f9273d753@cascadecougarsbasketball.com
+UID:e885114e1d2d1b7e4d2e@cascadecougarsbasketball.com
 DTSTAMP:20261005T000000Z
-DTSTART:20270114T020000Z
+DTSTART:20270114T023000Z
 DTEND:20270114T040000Z
 SUMMARY:JV2 Practice — Aux Gym
 LOCATION:Cascade High School — Aux Gym
@@ -1775,20 +1775,20 @@ STATUS:CONFIRMED
 SEQUENCE:0
 END:VEVENT
 BEGIN:VEVENT
-UID:e3aeebab9eba7d7fefb8@cascadecougarsbasketball.com
+UID:469443a93040f1b061e2@cascadecougarsbasketball.com
 DTSTAMP:20261005T000000Z
-DTSTART:20270211T014500Z
-DTEND:20270211T022000Z
-SUMMARY:TENTATIVE — Cascade Boys Basketball Program Dinner #3
+DTSTART:20270211T013000Z
+DTEND:20270211T020000Z
+SUMMARY:Cascade Boys Basketball Program Dinner #3
 LOCATION:Cascade High School — dinner location TBD
-DESCRIPTION:Tentative gym-sharing slot. Check cascadecougarsbasketball.com for current details and updates.
-STATUS:TENTATIVE
+DESCRIPTION:Cascade Boys Basketball. Check cascadecougarsbasketball.com for current details and updates.
+STATUS:CONFIRMED
 SEQUENCE:0
 END:VEVENT
 BEGIN:VEVENT
-UID:7d21460179612aa5daed@cascadecougarsbasketball.com
+UID:4fa2cd14c070da41b836@cascadecougarsbasketball.com
 DTSTAMP:20261005T000000Z
-DTSTART:20270211T020000Z
+DTSTART:20270211T023000Z
 DTEND:20270211T040000Z
 SUMMARY:JV2 Practice — Aux Gym
 LOCATION:Cascade High School — Aux Gym
