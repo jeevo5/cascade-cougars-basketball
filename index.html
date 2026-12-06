@@ -92,9 +92,6 @@
 .placeholder-card{position:relative;overflow:hidden;border:1px solid #292929;padding:28px;min-height:250px;display:flex;flex-direction:column;justify-content:flex-end;background:#111;color:#fff}
 .placeholder-card::before{content:"";position:absolute;inset:0;background-size:cover;background-position:center;transform:scale(1.02)}
 .placeholder-card::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(0,0,0,.04),rgba(0,0,0,.70))}
-.placeholder-card:nth-child(1)::before{background-image:url('assets/team-huddle-2026.webp');background-position:50% 45%}
-.placeholder-card:nth-child(2)::before{background-image:url('assets/jv-team-2025-26.webp');background-position:50% 50%}
-.placeholder-card:nth-child(3)::before{background-image:url('assets/jv2-team-2025-26.webp');background-position:50% 50%}
 .placeholder-card span,.placeholder-card h3{position:relative;z-index:2}
 .placeholder-card span{font-size:9px;color:var(--gold);letter-spacing:.15em;font-weight:900}
 .placeholder-card h3{font-family:Impact,'Arial Narrow',sans-serif;font-size:31px;margin:8px 0 0;text-shadow:0 2px 12px rgba(0,0,0,.55)}
@@ -221,6 +218,8 @@
 @media(max-width:620px){.parent-contact-signup{align-items:stretch;flex-direction:column;padding:22px 20px}.parent-contact-button{width:100%;white-space:normal}}
 
 .hero-parent-signup{display:inline-flex;align-items:center;justify-content:center;align-self:flex-start;background:var(--gold);color:#090909;min-height:48px;padding:12px 20px;margin-top:18px;font-size:12px;font-weight:900;letter-spacing:.09em;text-align:center}.hero-parent-signup:hover{background:#edc747}.hero-parent-signup:focus-visible{outline:3px solid white;outline-offset:3px}@media(max-width:620px){.hero-parent-signup{width:100%;max-width:340px}.header .nav{top:72px}}@media(min-width:981px) and (max-width:1200px){.nav{gap:14px}.nav a{letter-spacing:.07em}}
+
+.hard-hat-section{padding-top:48px;padding-bottom:54px}.hard-hat-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}.hard-hat-card{background:#111;color:#fff;border-top:5px solid var(--gold);padding:24px;min-width:0}.hard-hat-level{font-size:10px;letter-spacing:.1em;color:var(--gold);font-weight:900;line-height:1.5;margin:0 0 16px}.hard-hat-card h3{font-family:Impact,'Arial Narrow',sans-serif;font-size:clamp(26px,3vw,40px);line-height:1.1;margin:0}.hard-hat-date{color:#ddd;font-size:13px;margin:10px 0 18px}.hard-hat-sponsor{font-size:12px;font-weight:700;border-top:1px solid #444;padding-top:12px;margin-bottom:0}.hard-hat-archive{margin-top:20px;border:1px solid #ddd;padding:14px 18px}.hard-hat-archive summary{font-weight:800;cursor:pointer}.hard-hat-archive li{margin:8px 0;font-size:14px}.program-photo{margin:0;background:#111;align-self:start}.program-photo img{display:block;width:100%;height:auto}.program-photo figcaption{padding:12px 14px;color:#fff;font-size:10px;font-weight:900;letter-spacing:.09em;text-transform:uppercase;border-left:5px solid var(--gold)}@media(max-width:760px){.hard-hat-grid{grid-template-columns:1fr}.hard-hat-card{padding:20px}}
 </style>
 </head>
 <body>
@@ -265,7 +264,7 @@
 </section>
 
 <section class="feature-photos" aria-label="Cascade basketball action">
-<figure class="feature-photo dunk"><img src="assets/dunk-10.webp" alt="Cascade player number 10 dunking the basketball"><figcaption>Cougars in action</figcaption></figure>
+<figure class="feature-photo"><img src="assets/north-marion-timeout-2026-12-04.jpeg" alt="Cascade varsity players and coaches gathered during a timeout at North Marion" loading="lazy"><figcaption>One team · North Marion · Dec 4</figcaption></figure>
 
 </section>
 
@@ -276,11 +275,21 @@
 </div>
 </section>
 
-<section class="announcement-photo" aria-label="Cascade basketball action"><figure class="feature-photo zero"><img src="assets/player-0.webp" alt="Cascade player number 0 attacking off the dribble"><figcaption>Attack the paint</figcaption></figure></section>
+<section class="announcement-photo" aria-label="Cascade basketball action"><figure class="feature-photo"><img src="assets/north-marion-defense-2026-12-04.jpeg" alt="Cascade players defending North Marion on the basketball court" loading="lazy"><figcaption>Cougar defense · North Marion · Dec 4</figcaption></figure></section>
 
 <section class="upcoming-home" id="upcoming">
 <div class="upcoming-title"><div><p class="eyebrow">UPCOMING COUGAR EVENTS</p><h2>NEXT 5.</h2></div><p>A quick parent-friendly look at what is coming up next, in order.</p></div>
 <div class="next-five" id="nextFive"></div>
+</section>
+
+<section class="section hard-hat-section" id="hard-hat" aria-labelledby="hard-hat-title">
+<div class="section-head"><div><p class="eyebrow">2026–27 PLAYER RECOGNITION</p><h2 id="hard-hat-title">HARD HAT<br>AWARDS.</h2></div><p>Recognizing effort, toughness, teamwork and the work that makes our program better. Varsity awards are presented after games; JV and JV2 awards are presented weekly.</p></div>
+<div class="hard-hat-grid">
+<article class="hard-hat-card"><p class="hard-hat-level">VARSITY · WORKER OF THE GAME</p><h3>Jay Erickson</h3><p class="hard-hat-date">December 4 · North Marion</p><p class="hard-hat-sponsor">Presented by Chick-fil-A</p></article>
+<article class="hard-hat-card"><p class="hard-hat-level">JV · WORKER OF THE WEEK</p><h3>Liam Etzel</h3><p class="hard-hat-date">Week of November 30</p><p class="hard-hat-sponsor">Presented by Ted Ferry · State Farm</p></article>
+<article class="hard-hat-card"><p class="hard-hat-level">JV2 · WORKER OF THE WEEK</p><h3>Jaxson Unger</h3><p class="hard-hat-date">Week of November 30</p><p class="hard-hat-sponsor">Presented by Ted Ferry · State Farm</p></article>
+</div>
+<details class="hard-hat-archive"><summary>2026–27 award winners archive</summary><ul><li>Dec 4 · Varsity · Jay Erickson (North Marion)</li><li>Week of Nov 30 · JV · Liam Etzel</li><li>Week of Nov 30 · JV2 · Jaxson Unger</li></ul></details>
 </section>
 
 <section class="calendar-wrap" id="calendar">
@@ -373,7 +382,7 @@
 <div class="section-head"><div><p class="eyebrow">CASCADE BASKETBALL</p><h2>ONE PROGRAM.<br>ONE STANDARD.</h2></div><p>Our program identity is bigger than one roster or one season. These are the standards we want players throughout Cascade Basketball to recognize.</p></div>
 <div class="program-grid">
 <div><div class="program-values"><div class="value-chip">HUMILITY</div><div class="value-chip">PASSION / COMPETE</div><div class="value-chip">TOGETHER</div><div class="value-chip">SERVANTHOOD</div><div class="value-chip">THANKFULNESS</div></div><p style="margin-top:24px;color:#666;line-height:1.7;font-size:14px">Varsity, JV and JV2 are one Cascade program. This page will continue to grow with player information, program news, youth opportunities and community support.</p></div>
-
+<figure class="program-photo"><img src="assets/north-marion-prayer-2026-12-04.jpeg" alt="Cascade and North Marion basketball teams gathered together after their December 4 game" loading="lazy"><figcaption>Bigger than basketball · North Marion · Dec 4</figcaption></figure>
 </div>
 </section>
 
