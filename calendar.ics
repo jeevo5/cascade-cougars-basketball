@@ -1002,14 +1002,13 @@ STATUS:CONFIRMED
 SEQUENCE:0
 END:VEVENT
 BEGIN:VEVENT
-UID:439cfe147c2c4b3781c579ea3b5c9399@cascadecougarsbasketball.com
-DTSTAMP:20261231T235146Z
+UID:50f773fc6a782d81e7d3@cascadecougarsbasketball.com
+DTSTAMP:20261005T000000Z
 DTSTART:20270101T220000Z
 DTEND:20270102T000000Z
 SUMMARY:JV/Varsity Practice
 LOCATION:Cascade High School
-DESCRIPTION:Cascade Boys Basketball. Check cascadecougarsbasketball.com
-  for current details and updates.
+DESCRIPTION:Cascade Boys Basketball. Check cascadecougarsbasketball.com for current details and updates.
 STATUS:CONFIRMED
 SEQUENCE:0
 END:VEVENT
